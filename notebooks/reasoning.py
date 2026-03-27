@@ -12,7 +12,7 @@ try:
 except ImportError:
     def tqdm(iterable, **kwargs): return iterable
 
-INPUT_CSV = Path('../data/sampled_dataset.csv')
+INPUT_CSV = Path('../data/all_products_sample_1000.csv')
 OUTPUT_CSV = Path('../data/reasoning_manipulated_sampled_dataset.csv')
 MODEL = 'gemini-2.5-flash-lite'
 TEMPERATURE = 0.7
